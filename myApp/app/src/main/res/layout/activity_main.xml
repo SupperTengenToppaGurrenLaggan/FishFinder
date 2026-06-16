@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mainRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F0A2E"
+    android:orientation="vertical"
+    android:paddingBottom="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="22dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="22dp">
+
+        <ImageButton
+            android:id="@+id/menuButton"
+            style="@style/Widget.FishFinder.Button.Icon"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Меню"
+            android:padding="8dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_menu_main" />
+
+        <TextView
+            android:id="@+id/appTitleText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:letterSpacing="0.04"
+            android:text="FishFinder"
+            android:textColor="#F2F0FF"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/profileButton"
+            style="@style/Widget.FishFinder.Button.Icon"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Профиль"
+            android:padding="8dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_profile_main" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/actualPostsSectionTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="22dp"
+        android:letterSpacing="0.08"
+        android:text="АКТУАЛЬНЫЕ ПОСТЫ"
+        android:textColor="#A8A2E8"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/actualPostsCard"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="18dp"
+        android:layout_weight="3.35"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        app:cardBackgroundColor="#1B154A"
+        app:cardCornerRadius="26dp"
+        app:cardElevation="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#1B154A"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingTop="16dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="14dp">
+
+            <TextView
+                android:id="@+id/actualPostLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:includeFontPadding="true"
+                android:paddingStart="2dp"
+                android:paddingEnd="2dp"
+                android:maxLines="1"
+                android:text="Регион • рыба • дата"
+                android:textColor="#A8A2E8"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/actualPostTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:ellipsize="end"
+                android:includeFontPadding="true"
+                android:paddingStart="2dp"
+                android:paddingEnd="2dp"
+                android:maxLines="2"
+                android:text="Загружаем свежие рыболовные посты"
+                android:textColor="#F2F0FF"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/actualPostSummary"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginTop="6dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:includeFontPadding="true"
+                android:paddingStart="2dp"
+                android:paddingEnd="2dp"
+                android:lineSpacingExtra="2dp"
+                android:maxLines="6"
+                android:text="Сейчас подберём до четырёх разных публикаций из базы."
+                android:textColor="#CFCBFF"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/actualPostCounter"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:text="1 / 1"
+                android:textColor="#A8A2E8"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginEnd="18dp"
+        android:layout_weight="3.2"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Купить лучшие рыболовные снасти сейчас!"
+            android:textColor="#F2F0FF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="12dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/gearCard1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                app:cardBackgroundColor="#1C174F"
+                app:cardCornerRadius="22dp"
+                app:cardElevation="0dp">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:id="@+id/gearImage1"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="#1C174F"
+                        android:contentDescription="Рекомендация снастей 1"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/fishfinder_logo" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="72dp"
+                        android:layout_gravity="bottom"
+                        android:background="@drawable/gear_card_text_overlay" />
+
+                    <TextView
+                        android:id="@+id/gearTitle1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_marginBottom="14dp"
+                        android:ellipsize="end"
+                        android:gravity="center"
+                        android:maxLines="2"
+                        android:shadowColor="#90000000"
+                        android:shadowDx="0"
+                        android:shadowDy="1"
+                        android:shadowRadius="4"
+                        android:text="Витрина рекомендаций в разработке"
+                        android:textColor="#F2F0FF"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/gearCard2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                app:cardBackgroundColor="#1C174F"
+                app:cardCornerRadius="22dp"
+                app:cardElevation="0dp">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:id="@+id/gearImage2"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="#1C174F"
+                        android:contentDescription="Рекомендация снастей 2"
+                        android:padding="36dp"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/fishfinder_logo" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="76dp"
+                        android:layout_gravity="bottom"
+                        android:background="@drawable/gear_card_text_overlay" />
+
+                    <TextView
+                        android:id="@+id/gearTitle2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_marginBottom="14dp"
+                        android:ellipsize="end"
+                        android:gravity="center"
+                        android:maxLines="2"
+                        android:text="Подбор снастей будет добавлен"
+                        android:textColor="#F2F0FF"
+                        android:textSize="13sp" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,116 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# -----------------------------
+# Environment files and secrets
+# -----------------------------
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Backend service credentials
+**/firebase-admin-key.json
+**/google-sheets-file.json
+
+# Android Firebase configuration
+**/google-services.json
+
+# Signing keys and certificates
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+
+# -----------------------------
+# Android / Gradle
+# -----------------------------
+.gradle/
+**/build/
+local.properties
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Generated application packages
+*.apk
+*.aab
+
+# -----------------------------
+# IDEs and editors
+# -----------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# -----------------------------
+# Logs, caches and temporary files
+# -----------------------------
+*.log
+*.tmp
+*.temp
+.cache/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# -----------------------------
+# Operating system files
+# -----------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# -----------------------------
+# Database dumps and local PostgreSQL data
+# -----------------------------
+*.dump
+*.backup
+*.bak
+*.sql.gz
+backups/
+db_backups/
+pgdata/
+postgres-data/
+
+# -----------------------------
+# Miscellaneous generated files
+# -----------------------------
+*.pid
+*.orig
+*.rej

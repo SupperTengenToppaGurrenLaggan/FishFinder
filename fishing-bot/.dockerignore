@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.git/
+.idea/
+*.log
+.env
+.env.*
+!*.example
+firebase-admin-key.json
+google-sheets-file.json
+*.dump
+*.backup

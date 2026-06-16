@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/editProfileRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0835"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageButton
+                android:id="@+id/menuButton"
+                style="@style/Widget.FishFinder.Button.Icon"
+                android:layout_width="54dp"
+                android:layout_height="54dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Меню"
+                android:padding="8dp"
+                android:src="@drawable/ic_menu_main" />
+            <Space android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+            <ImageButton
+                android:id="@+id/profileButton"
+                style="@style/Widget.FishFinder.Button.Icon"
+                android:layout_width="54dp"
+                android:layout_height="54dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Профиль"
+                android:padding="8dp"
+                android:src="@drawable/ic_profile_main" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Редактировать профиль"
+            android:textColor="#F2F0FF"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/result_card_bg"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <EditText
+                android:id="@+id/editProfileNameInput"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:background="@drawable/input_bg"
+                android:hint="Имя пользователя"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="#F2F0FF"
+                android:textColorHint="#A8A2E8" />
+
+            <EditText
+                android:id="@+id/editProfileCityInput"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/input_bg"
+                android:hint="Город"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="#F2F0FF"
+                android:textColorHint="#A8A2E8" />
+
+            <EditText
+                android:id="@+id/editProfileFishInput"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/input_bg"
+                android:hint="Любимая рыба"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="#F2F0FF"
+                android:textColorHint="#A8A2E8" />
+
+            <Button
+                android:id="@+id/saveEditProfileButton"
+                style="@style/Widget.FishFinder.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/button_primary_bg"
+                android:text="Сохранить"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
+
+

@@ -1,0 +1,20 @@
+<resources>
+    <style name="Base.Theme.FishFinderApp" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.FishFinderApp" parent="Base.Theme.FishFinderApp" />
+
+    <style name="ProfileValue">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">14dp</item>
+        <item name="android:background">@drawable/input_bg</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textColor">#F2F0FF</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+    <style name="ShapeAppearanceOverlay.FishFinder.CircleImage" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
